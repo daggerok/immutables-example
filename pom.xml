@@ -22,7 +22,7 @@
     <vavr.version>0.10.2</vavr.version>
     <log4j.version>2.12.1</log4j.version>
     <lombok.version>1.18.8</lombok.version>
-    <assertj.version>3.13.2</assertj.version>
+    <assertj.version>3.27.7</assertj.version>
     <cdi-api.version>2.0.SP1</cdi-api.version>
     <jandex.version>2.1.1.Final</jandex.version>
     <junit4.version>4.13-beta-3</junit4.version>
